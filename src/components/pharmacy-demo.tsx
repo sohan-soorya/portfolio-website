@@ -20,7 +20,7 @@ export function PharmacyDemo() {
       <div className="pharmacy-window">
         <div className="window-bar"><span className="window-brand"><span aria-hidden="true">✳</span> Pharmacy</span><span className="mono">Dispensing</span></div>
         <div className="demo-content">
-          <div className="demo-heading"><div><p className="eyebrow">A detail that matters</p><h2>Choose the right batch.</h2></div><span className="specimen-mark" aria-hidden="true">↗</span></div>
+          <div className="demo-heading"><div><p className="eyebrow">A detail that matters</p><h2>Choose the right batch</h2></div><span className="specimen-mark" aria-hidden="true">↗</span></div>
           <p className="demo-intro">Same item. Different stock. Try a batch and quantity.</p>
           <fieldset className="batch-options">
             <legend className="sr-only">Select a sample batch</legend>

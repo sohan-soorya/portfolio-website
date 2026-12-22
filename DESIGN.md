@@ -269,3 +269,16 @@ Additional acceptance: exercise all three selections with click and keyboard, ve
 ## Approved viewport-fit refinement
 
 The user requested that the complete hero, selected project section, and résumé fit the visible desktop window, and asked to remove the résumé monogram. At widths of 1100px and above, use compact spacing, a 64px header, shorter section introductions, and side-by-side source records in product illustrations. Keep all project text and the four-step workflow visible. Arrange résumé experience above adjacent education and capabilities, beside the PDF panel; remove the “S.” decoration at every width. Validate the full sections against a 695px-high browser viewport, including 1280px and 1536px widths. Preserve natural document flow at smaller widths and under increased text zoom instead of clipping content, scaling the page, or introducing nested scroll regions.
+
+## CRM content extension — December 2026
+
+The user requested inclusion of the new Ayusmart CRM project. Extend the existing project selector and decision table to four projects, retaining the original three in their current order and appending CRM. Use four equal selector columns on desktop and the existing stacked mobile treatment. Reuse the current product-sheet visual, typography, color tokens, and four-step workflow; no new interaction or visual language is introduced.
+
+Add `/work/ayusmart-crm` using the shared case-study structure, with “In development” beside its project discipline and “Progress & limitations” for its final chapter. Its illustration explains saved drafts, fixed approved versions, and separate scheduling. Describe implemented template editing, audience policy, group messaging, and background execution without implying production adoption. State the source-evidence and refresh dependencies for live provider-verification reminders. Include the ongoing project and Node.js / Express in the on-page résumé; the downloadable PDF remains a separate supplied document.
+
+
+## Approved focused polish — 22 December 2026
+
+The user approved a focused unslop pass within Product Studio. Retain the ivory/sage/green palette, Geist families, Georgia hero italic, section order, native project selection, and static product illustrations. Labels use sentence case with 0.01em tracking; diagram and specimen annotations have a 12px minimum. Desktop project summaries use 16px text and workflow explanations 13px. Compact selector padding and specimen spacing preserve the approved desktop fit without clipping. Spacing declarations follow 4px steps, allowing 2px nudges inside controls. Short headings omit terminal periods; the approved hero keeps its original punctuation. The opening paragraph names interfaces, APIs, data pipelines, and AI workflows, then grounds them in the existing Ayusmart projects.
+
+Polish methodology: unslop by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0; applied alongside the project's Emil and Apple design guidance. No generated imagery or new dependency is needed.

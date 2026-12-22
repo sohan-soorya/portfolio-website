@@ -172,6 +172,25 @@ Paths below are relative to their named repository unless a complete path is sup
 
 The AI repository is at `C:/Users/Sohan Soorya K/Sohan Soorya K/ayusmart/ai_platform`, beside `smartcare_platform`.
 
+## Ayusmart CRM source review — December 2026
+
+The user identified `smartcare_platform/crm` as a new project they have started within Ayusmart and requested its inclusion. Describe their role as full-stack development; sole ownership, production adoption, performance figures, and campaign outcomes have not been established.
+
+| Source within `smartcare_platform/crm` | Evidence used |
+| --- | --- |
+| `AGENTS.md`, `backend/package.json`, `frontend/package.json` | Internal staff CRM; JavaScript ES modules, React, Node.js / Express, MySQL, Webpack, Tiptap. |
+| `frontend/README.md`, `frontend/src/DesignEditor.jsx`, `frontend/src/RichTextEditor.jsx` | Campaign editor, template builder, rich-text formatting, group messaging, preview and approval workflow. |
+| `shared/emailDesign.js` | Structured template documents; shared HTML/plain-text renderer with validation. |
+| `backend/src/app.js` | Authenticated staff API, same-origin frontend, HttpOnly-session integration, unsubscribe confirmation flow. |
+| `backend/src/Services/WorkflowService.js` | Versioned drafts, content-fingerprint checks, explicit approval and recorded approval attribution. |
+| `backend/src/Services/AudienceService.js` | Recipient evidence, freshness, status and contact checks; audience preview alone authorizes no sends. |
+| `backend/src/Services/SchedulingService.js`, `backend/docs/automation.md` | Explicit scheduling, persistent worker, MySQL execution locks, saved group recipients, suppression checks, uncertain-submission holds. |
+| `backend/docs/automation.md` | Live verification reminders still depend on authoritative action-required/contact evidence and supported source refresh. API acceptance is distinct from inbox delivery. |
+
+Public content identifies the CRM as in development. Product visuals illustrate system states without exposing real providers, recipient addresses, credentials, source records, or internal filesystem paths. CRM source remains unchanged.
+
+Validation: lint, TypeScript, production build, and diff whitespace checks passed. Browser checks confirmed the fourth native selector and arrow-key navigation expose one project panel, the CRM link opens its case study, and the homepage and CRM page reflow without horizontal overflow at 320, 390, 768, 1024, and desktop widths. The CRM chapter plus header measured approximately 686px at 1280px width after the compact-copy adjustment. The existing light theme, focus treatment, and reduced-motion CSS are reused; no new animation, client component, or dependency was added. The on-page résumé includes CRM; the supplied PDF is unchanged.
+
 ## Skill selection
 
 Surveyed the available skill catalog and local skill inventory. Read the full instructions for `ui-ux-pro-max`, `gpt-taste`, and `emil-design-eng`. Used the UX skill’s design-system search as exploration input. Its automatic handwritten font/masonry recommendations do not suit this project. The project’s requirements for clarity, restraint, accessible interaction, and three genuinely different directions take priority over generic effects, mandatory GSAP, random layouts, and bento prescriptions in third-party guidance.
@@ -201,3 +220,24 @@ The selector uses native radios and CSS, with no additional client JavaScript. C
 ### Follow-up: complete sections within the desktop viewport
 
 Removed the résumé monogram and compacted the desktop hero, selected work, and résumé layouts. At 1280×695 and 1536×695, measured section heights including the header: hero 639–642px, all three work selections 664–679px, and résumé 612–635px. Each complete section fits the tested viewport without hiding text or using internal scrollbars. Keyboard project selection still exposes exactly one panel. Checked 320, 390, 768, and 1024px reflow without horizontal overflow; narrow layouts retain natural vertical scrolling. Lint, quantity tests, production build, and diff whitespace checks passed.
+
+
+## Focused Product Studio polish — 22 December 2026
+
+User approved the source audit and focused direction before editing. Retained Product Studio colors, fonts, hero italic, section order, native controls, and the existing four projects. Preserved all pre-existing changes, including CRM and the supplied résumé PDF.
+
+| Pass | Before | After / judgment |
+| --- | --- | --- |
+| Spacing | One-off margins, paddings, and gaps | 4px steps, with 2px control nudges; compact desktop selectors |
+| Color | Approved ivory, sage, green | Kept the approved palette and contrast relationships |
+| Icons | Existing arrows and specimen marks | Kept the existing icon treatment; no added decoration |
+| Copy | Generic opening and inconsistent heading punctuation | Named the actual engineering work; removed terminal periods from short headings, preserving the hero |
+| Type | Uppercase tracked labels; 9–11px annotations | Sentence-case labels at 0.01em; 12px annotation minimum; 16px desktop project summaries and 13px workflow explanations |
+| Layout | Approved responsive composition and desktop fit | Preserved; recovered space in selector and specimen padding |
+| Details | One-off résumé offset and caption spacing | Consistent 8px document offset and caption rhythm |
+| Visuals | Purposeful product specimens | Kept all specimens; no image generation or image prompt |
+| Motion | Immediate native state changes and restrained feedback | Preserved; no new motion or JavaScript |
+
+Browser validation: visually inspected the desktop hero, desktop selected work, and 390px mobile opening. Measured homepage reflow at 320, 390, 768, 1024, 1280, and 1536px, and all four case studies at 320, 390, 768, 1024, and 1440px without horizontal page overflow. Each case study retains one h1. At 1280×695 and 1536×695, complete sections including the header measure 656–659px for the hero, 681–694px across all project selections, and 663–687px for résumé. Keyboard arrows switch the native project selector with a visible focus outline and exactly one exposed panel. Quantity validation changes correctly for an over-stock value and keyboard batch switching. No browser console errors were observed.
+
+Reduced-motion and increased-contrast rules remain in place; OS preference emulation and actual 200% browser zoom were not exercised. No dependencies, generated assets, or client interaction code were added. Methodology credit: unslop by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0.
